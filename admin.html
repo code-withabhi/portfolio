@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        body { background: #f7f7f7; margin:0; font-family: 'Segoe UI', Arial, sans-serif;}
+        .sidebar { width:220px; background:#222; color:#fff; position:fixed; top:0; left:0; height:100vh; padding-top:40px;}
+        .sidebar h2 { text-align:center; margin-bottom:30px;}
+        .sidebar button { display:block; width:80%; margin:18px auto; background:#007bff; color:#fff; border:none; padding:12px; border-radius:8px; font-size:16px; cursor:pointer;}
+        .sidebar button.active, .sidebar button:hover { background:#0056b3;}
+        .main { margin-left:220px; padding:40px;}
+        .admin-form { max-width: 400px; margin: 40px auto; background: #fff; padding: 24px; border-radius: 12px; box-shadow: 0 2px 12px rgba(0,0,0,0.09);}
+        .admin-form input, .admin-form textarea { width: 100%; margin-bottom: 14px; padding: 8px; border-radius: 6px; border: 1px solid #ccc;}
+        .admin-form button { background: #28a745; color: #fff; border: none; padding: 10px 22px; border-radius: 6px; font-size: 16px; cursor: pointer;}
+        .admin-form button:hover { background: #218838;}
+        .product-list { max-width:800px; margin:40px auto;}
+        .product-card { background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.07); margin-bottom:24px; padding:18px; display:flex; align-items:center;}
+        .product-card img { width:80px; height:80px; object-fit:cover; border-radius:8px; margin-right:20px;}
+        .product-card .info { flex:1;}
+        .product-card .actions button { margin-left:10px; background:#ffc107; color:#222; border:none; padding:7px 14px; border-radius:6px; cursor:pointer;}
+        .product-card .actions button:hover { background:#e0a800;}
+        .logout-btn { position:absolute; bottom:30px; left:50%; transform:translateX(-50%); background:#dc3545; color:#fff; border:none; padding:10px 22px; border-radius:6px; font-size:16px; cursor:pointer;}
+        .logout-btn:hover { background:#b52a37;}
+    </style>
+</head>
+<body>
+    <div class="sidebar">
+        <h2>Admin Panel</h2>
+        <button id="addBtn" class="active">Add Product</button>
+        <button id="viewBtn">View Products</button>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+    <div class="main">
+        <div id="addProductSection">
+            <h1 style="text-align:center;">Add New Product</h1>
+            <form class="admin-form" id="productForm">
+                <input name="name" placeholder="Product Name" required>
+                <textarea name="description" placeholder="Description" required></textarea>
+                <input name="image" placeholder="Image URL" required>
+                <input name="price" placeholder="Price" required>
+                <input name="demo" placeholder="Demo Page URL" required>
+                <input name="link" placeholder="Buy/Contact Link" required>
+                <button type="submit">Add Product</button>
+            </form>
+        </div>
+        <div id="viewProductSection" style="display:none;">
+            <h1 style="text-align:center;">Existing Products</h1>
+            <div class="product-list" id="product-list"></div>
+        </div>
+    </div>
+    <script src="admin.js"></script>
+    <script>
+        // Password protection
+        if(localStorage.getItem("admin_logged_in") !== "1") window.location = "login.html";
+
+        // Sidebar navigation
+        document.getElementById('addBtn').onclick = function() {
+            this.classList.add('active');
+            document.getElementById('viewBtn').classList.remove('active');
+            document.getElementById('addProductSection').style.display = '';
+            document.getElementById('viewProductSection').style.display = 'none';
+        };
+        document.getElementById('viewBtn').onclick = function() {
+            this.classList.add('active');
+            document.getElementById('addBtn').classList.remove('active');
+            document.getElementById('addProductSection').style.display = 'none';
+            document.getElementById('viewProductSection').style.display = '';
+            displayProducts();
+        };
+        function logout() {
+            localStorage.removeItem("admin_logged_in");
+            window.location = "login.html";
+        }
+    </script>
+</body>
+</html>

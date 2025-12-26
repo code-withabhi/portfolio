@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demo Links and Downloads">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Demo Links</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" />
+    <style>
+    body {
+        font-family: 'Poppins', Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+        min-height: 100vh;
+        text-align: center;
+    }
+    header {
+        background: linear-gradient(90deg, #43cea2 0%, #185a9d 100%);
+        color: #fff;
+        padding: 32px 0 24px 0;
+        box-shadow: 0 2px 12px rgba(24,90,157,0.08);
+        letter-spacing: 1px;
+    }
+    h1 {
+        margin: 0;
+        font-size: 2.1rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+    }
+    main {
+        padding: 24px 10px;
+    }
+    .demo-container {
+        display: flex;
+        justify-content: center;
+        gap: 40px; /* Increased gap */
+        flex-wrap: wrap;
+        margin: 30px auto; /* Better vertical spacing */
+        max-width: 1200px; /* Limit maximum width */
+        padding: 0 20px; /* Add side padding */
+    }
+    .demo-card {
+        background: linear-gradient(135deg, #fff 70%, #e0eafc 100%);
+        border: none;
+        border-radius: 18px;
+        box-shadow: 0 4px 18px rgba(44,62,80,0.13);
+        padding: 35px 30px; /* More consistent padding */
+        width: 340px; /* Slightly wider */
+        min-height: 280px; /* Minimum height for consistency */
+        max-width: 95vw;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between; /* Better vertical alignment */
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        position: relative;
+    }
+    .demo-card:hover {
+        transform: translateY(-8px) scale(1.04);
+        box-shadow: 0 8px 32px rgba(44,62,80,0.18);
+    }
+    .demo-card h2 {
+        font-size: 1.3rem;
+        margin-bottom: 12px;
+        color: #185a9d;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+    }
+    .demo-card p {
+        color: #555;
+        margin-bottom: 12px;
+        font-size: 1rem;
+        min-height: 32px;
+    }
+    .demo-card h4 {
+        margin: 8px 0 0 0;
+        font-size: 0.98rem;
+        color: #43cea2;
+        font-weight: 500;
+        letter-spacing: 1px;
+    }
+    .demo-icon {
+        font-size: 1.3em;
+        color: #43cea2;
+        margin-right: 5px;
+        transition: transform 0.3s ease;
+    }
+
+    .demo-card:hover .demo-icon {
+        transform: scale(1.2);
+    }
+    .demo-button {
+        display: inline-flex; /* Changed to inline-flex */
+        align-items: center; /* Center icon with text */
+        justify-content: center;
+        gap: 8px; /* Space between icon and text */
+        padding: 12px 28px;
+        color: #fff;
+        background: linear-gradient(90deg, #43cea2 60%, #185a9d 100%);
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 1.08rem;
+        font-weight: 600;
+        box-shadow: 0 2px 8px rgba(24,90,157,0.09);
+        transition: all 0.3s ease;
+        margin-top: 20px;
+        border: none;
+        outline: none;
+        cursor: pointer;
+    }
+    .demo-button:hover, .demo-button:focus {
+        background: linear-gradient(90deg, #185a9d 60%, #43cea2 100%);
+        color: #fff;
+        transform: scale(1.07);
+        box-shadow: 0 4px 16px rgba(44,62,80,0.13);
+    }
+    @media (max-width: 900px) {
+        .demo-container {
+            gap: 25px;
+            padding: 0 15px;
+        }
+        .demo-card {
+            width: calc(50% - 40px); /* Better width calculation */
+            min-width: 280px;
+            padding: 25px 20px;
+        }
+    }
+    @media (max-width: 600px) {
+        header {
+            padding: 22px 10px; /* Added horizontal padding */
+        }
+        h1 {
+            font-size: 1.4rem;
+        }
+        .demo-container {
+            gap: 20px;
+        }
+        .demo-card {
+            width: 100%;
+            min-height: 240px;
+            padding: 20px 15px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><i class="fa-solid fa-flask demo-icon"></i>Demo Links</h1>
+    </header>
+    <main>
+        <div class="demo-container">
+            <div class="demo-card">
+                <h2><i class="fa-solid fa-mobile-screen-button demo-icon"></i>APK Download</h2>
+                <p>Click the button below to download mobile apk demo.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.iqueen.brandpeak" 
+                   target="_blank" 
+                   rel="noopener noreferrer" 
+                   class="demo-button" 
+                   aria-label="Download APK">
+                    <i class="fa-solid fa-download" aria-hidden="true"></i> Download
+                </a>
+            </div>
+            <div class="demo-card">
+                <h2><i class="fa-solid fa-user-shield demo-icon"></i>Admin Access</h2>
+                <p>Click the button below to view Admin Access</p>
+                <h4><i class="fa-solid fa-envelope"></i> demo@gmail.com <br>
+                    <i class="fa-solid fa-key"></i> 12345678</h4>
+                <a href="https://iqueenstudio.com/brand/admin/" target="_blank" class="demo-button">
+                    <i class="fa-solid fa-arrow-right-to-bracket"></i> Go to Admin Panel
+                </a>
+            </div>
+        </div>
+    </main>
+    <script>
+    // Fallback if FontAwesome fails to load
+    window.addEventListener('error', function(e) {
+        if (e.target.tagName === 'LINK' && e.target.href.includes('font-awesome')) {
+            const icons = document.querySelectorAll('.fa-solid');
+            icons.forEach(icon => icon.style.display = 'none');
+        }
+    }, true);
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Demo Unavailable</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"/>
+    <style>
+        body {
+            font-family: 'Poppins', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            background: linear-gradient(120deg, #e0eafc 0%, #cfdef3 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .demo-message {
+            background: linear-gradient(135deg, #fff 70%, #e0eafc 100%);
+            border-radius: 18px;
+            box-shadow: 0 4px 18px rgba(44,62,80,0.13);
+            padding: 38px 28px;
+            text-align: center;
+            max-width: 95vw;
+        }
+        .demo-message h1 {
+            font-size: 1.6rem;
+            color: #185a9d;
+            font-weight: 700;
+            margin-bottom: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+        .demo-message p {
+            font-size: 1.08rem;
+            color: #555;
+            margin-bottom: 18px;
+        }
+        .contact-btn {
+            display: inline-block;
+            padding: 12px 28px;
+            color: #fff;
+            background: linear-gradient(90deg, #43cea2 60%, #185a9d 100%);
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1.08rem;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(24,90,157,0.09);
+            transition: background 0.3s, transform 0.2s;
+            border: none;
+            outline: none;
+        }
+        .contact-btn:hover, .contact-btn:focus {
+            background: linear-gradient(90deg, #185a9d 60%, #43cea2 100%);
+            color: #fff;
+            transform: scale(1.07);
+            box-shadow: 0 4px 16px rgba(44,62,80,0.13);
+        }
+        @media (max-width: 600px) {
+            .demo-message {
+                padding: 18px 6px;
+            }
+            .demo-message h1 {
+                font-size: 1.1rem;
+                gap: 7px;
+            }
+            .demo-message p, .contact-btn {
+                font-size: 0.98rem;
+                padding: 10px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-message">
+        <h1><i class="fa-solid fa-triangle-exclamation"></i>Admin demo not live</h1>
+        <p>Contact us for a demo:<br>
+        <strong><i class="fa-solid fa-phone"></i> +91 8969479489</strong></p>
+        <a href="https://wa.me/918969479489" target="_blank" class="contact-btn">
+            <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+        </a>
+    </div>
+</body>
+</html>
